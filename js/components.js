@@ -160,7 +160,7 @@
           </div>
         </div>
         <div class="footer-bottom">
-          <span>&copy; 2025 TJ's Property Care LLC. All rights reserved.</span>
+          <span>&copy; 2026 TJ's Property Care LLC. All rights reserved.</span>
           <div class="footer-social">
             <a href="https://www.facebook.com/profile.php?id=61588699485808" target="_blank" rel="noopener" aria-label="Facebook">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
