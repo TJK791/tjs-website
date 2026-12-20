@@ -1,8 +1,8 @@
-# TJ's Property Management Website
+# TJ's Property Care LLC Website
 
 **Live site:** [tjsmanagement.com](https://tjsmanagement.com)
 
-A professional multi-page website for TJ's Property Management — a landscaping and hardscaping company founded in Victor, NY, serving all of Upstate New York.
+A professional multi-page website for TJ's Property Care LLC — a landscaping and hardscaping company founded in Victor, NY, serving all of Upstate New York.
 
 ---
 
@@ -144,4 +144,4 @@ All phone numbers and email appear in both `js/components.js` (nav/footer) and i
 
 ---
 
-*Built for TJ's Property Management — Victor, NY*
+*Built for TJ's Property Care LLC — Victor, NY*
