@@ -18,7 +18,7 @@ Pure HTML/CSS/JS, no frameworks. Hosted on GitHub Pages at tjspropertycare.com (
 
 ## Contact info
 - Phones: 585-364-1594
-- Email: tjspropertymngmnt@gmail.com
+- Email: tjspropertycarellc@gmail.com
 - Review form: Formspree xzdqoaqa
 - GA4 tag: G-G55DL7P15L (in every page's head)
 
