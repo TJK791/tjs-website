@@ -36,7 +36,7 @@
         </div>
         <div class="nav-panel-footer">
           <p>Looking forward to hearing from you!</p>
-          <a href="tel:3153320905" class="btn btn-white">Call Us</a>
+          <a href="tel:5853641594" class="btn btn-white">Call Us</a>
         </div>
       </div>
     `;
@@ -44,7 +44,7 @@
     const topBarHTML = `
       <div class="site-top-bar" id="site-top-bar">
         <div class="site-top-bar-inner">
-          <a href="tel:3153320905" class="site-top-call" aria-label="Call us">
+          <a href="tel:5853641594" class="site-top-call" aria-label="Call us">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.4 10.9a19.79 19.79 0 01-3.07-8.67A2 2 0 012.3 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
           </a>
           <a href="${root}index.html" class="site-top-logo">
@@ -141,8 +141,7 @@
                 <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.4 10.9a19.79 19.79 0 01-3.07-8.67A2 2 0 012.3 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
               </svg>
               <div>
-                <a href="tel:3153320905">315-332-0905</a><br>
-                <a href="tel:5853536926">585-353-6926</a>
+                <a href="tel:5853641594">585-364-1594</a>
               </div>
             </div>
             <div class="footer-contact-item">
