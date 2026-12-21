@@ -7,6 +7,7 @@ Pure HTML/CSS/JS, no frameworks. Hosted on GitHub Pages at tjspropertycare.com (
 - css/style.css (global), js/components.js (shared nav panel + footer), js/main.js
 - images/{founders,logos}, images/hardscaping/{before,after,other}, images/mulching/{before,after,other}
 - afterN.JPG pairs with beforeN.JPG. Paths are case-sensitive (.JPG).
+- Logo: images/logos/logo.jpg
 
 ## Conventions
 - The slide-out nav and footer are injected by js/components.js. Never hardcode a nav panel in a page (it caused a double-open bug).
@@ -21,9 +22,6 @@ Pure HTML/CSS/JS, no frameworks. Hosted on GitHub Pages at tjspropertycare.com (
 - Email: tjspropertycarellc@gmail.com
 - Reviews page links to Google review (https://maps.app.goo.gl/WEJ5yDwt8vh7hZ4Q9); pages/testimonials.html holds the customer review cards.
 - GA4 tag: G-G55DL7P15L (in every page's head)
-
-## In progress
-- Renaming "Property Management" to "Property Care LLC" across the site. The logo image still says Property Management.
 
 ## Working style
 - Change only what I ask. Don't touch image paths or unrelated code.

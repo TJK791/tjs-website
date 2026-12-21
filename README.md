@@ -49,7 +49,7 @@ To use your custom domain `tjsmanagement.com`:
 
 ## 🖼️ Adding Your Logo
 
-1. Save your logo file as **`images/logo.png`** (PNG with transparent background works best)
+1. Save your logo file as **`images/logos/logo.jpg`** (PNG with transparent background works best)
 2. The logo appears in the navbar and footer automatically on every page
 3. Recommended size: at least 200×200px (it displays at 52px tall in nav, 64px in footer)
 
