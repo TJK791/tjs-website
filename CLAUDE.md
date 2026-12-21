@@ -3,7 +3,7 @@
 Pure HTML/CSS/JS, no frameworks. Hosted on GitHub Pages at tjspropertycare.com (DNS at Squarespace). tjsmanagement.com forwards to it.
 
 ## Structure
-- index.html, pages/{about,hardscaping,mulching,our-work,reviews,contact}.html
+- index.html, pages/{about,hardscaping,mulching,our-work,reviews,testimonials,contact}.html
 - css/style.css (global), js/components.js (shared nav panel + footer), js/main.js
 - images/{founders,logos}, images/hardscaping/{before,after,other}, images/mulching/{before,after,other}
 - afterN.JPG pairs with beforeN.JPG. Paths are case-sensitive (.JPG).
@@ -19,7 +19,7 @@ Pure HTML/CSS/JS, no frameworks. Hosted on GitHub Pages at tjspropertycare.com (
 ## Contact info
 - Phones: 585-364-1594
 - Email: tjspropertycarellc@gmail.com
-- Review form: Formspree xzdqoaqa
+- Reviews page links to Google review (https://maps.app.goo.gl/WEJ5yDwt8vh7hZ4Q9); pages/testimonials.html holds the customer review cards.
 - GA4 tag: G-G55DL7P15L (in every page's head)
 
 ## In progress
