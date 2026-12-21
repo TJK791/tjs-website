@@ -17,7 +17,7 @@ Pure HTML/CSS/JS, no frameworks. Hosted on GitHub Pages at tjspropertycare.com (
 - Our Work tabs: All Projects, Patio & Paver Work, Mulching & Bed Work, Fire Pits & Outdoor Living. All items are before/after pairs.
 
 ## Contact info
-- Phones: 315-332-0905, 585-353-6926
+- Phones: 585-364-1594
 - Email: tjspropertymngmnt@gmail.com
 - Review form: Formspree xzdqoaqa
 - GA4 tag: G-G55DL7P15L (in every page's head)
