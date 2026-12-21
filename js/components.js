@@ -32,6 +32,7 @@
           </div>
           <a href="${root}pages/our-work.html">Our Work</a>
           <a href="${root}pages/reviews.html">Reviews</a>
+          <a href="${root}pages/testimonials.html">Testimonials</a>
           <a href="${root}pages/contact.html">Contact</a>
         </div>
         <div class="nav-panel-footer">
@@ -131,6 +132,7 @@
               <li><a href="${root}pages/mulching.html">Mulching & Bed Work</a></li>
               <li><a href="${root}pages/our-work.html">Our Work</a></li>
               <li><a href="${root}pages/reviews.html">Reviews</a></li>
+              <li><a href="${root}pages/testimonials.html">Testimonials</a></li>
               <li><a href="${root}pages/contact.html">Free Estimate</a></li>
             </ul>
           </div>
